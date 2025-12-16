@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+      <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+<h1>hi</h1>
+    
+      <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+    <div>
+        <video id="input" width="0px" height="0px"></video>
+        <canvas id="output" width="640px" height="480px"></canvas>
+        <canvas id="wow" width="640px" height="480px"></canvas>
+        <h1 id="data"></h1>
+    </div>
+    <script type="module" src="main.js"></script>
+
+        <button id="startCamera" style="display:none; padding: 10px 20px; font-size: 16px;">Start Camera</button>
+
+
+</body>
+</html>
