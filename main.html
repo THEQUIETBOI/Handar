@@ -14,17 +14,23 @@
 <body>
 <h1>hi</h1>
     
-      <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js",
+      "three/examples/jsm/controls/OrbitControls.js": "https://cdn.jsdelivr.net/npm/three@0.182.0/examples/jsm/controls/OrbitControls.js"
+    }
+  }
+  </script>
     <div>
         <video id="input" width="0px" height="0px"></video>
-        <canvas id="output" width="640px" height="480px"></canvas>
-        <canvas id="wow" width="640px" height="480px"></canvas>
+        <canvas id="output" width="500" height="500"></canvas>
+        <canvas id="wow" width="500" height="500"></canvas>
         <h1 id="data"></h1>
     </div>
     <script type="module" src="main.js"></script>
 
-        <button id="startCamera" style="display:none; padding: 10px 20px; font-size: 16px;">Start Camera</button>
+        <button id="startCamera"  padding: 10px 20px; font-size: 16px;">Start Camera</button>
 
 
 </body>
